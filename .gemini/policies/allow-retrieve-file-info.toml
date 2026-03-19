@@ -1,0 +1,5 @@
+[[rule]]
+toolName = "run_shell_command"
+commandPrefix = ["python .gemini/docs/retrieve_file_info.py", "python3 .gemini/docs/retrieve_file_info.py"]
+decision = "allow"
+priority = 100
